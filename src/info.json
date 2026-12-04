@@ -1,0 +1,91 @@
+{
+  "identifier": "com.bobplugin.volc.mt",
+  "version": "0.1.0",
+  "category": "translate",
+  "name": "火山机器翻译",
+  "summary": "对接火山引擎豆包语音机器翻译大模型（matx_translate）",
+  "icon": "001",
+  "author": "bob-plugin-volc",
+  "homepage": "https://github.com/ripperhe/bob",
+  "minBobVersion": "1.8.0",
+  "options": [
+    {
+      "identifier": "authMode",
+      "type": "menu",
+      "title": "鉴权方式",
+      "desc": "新版控制台使用 API Key；旧版控制台使用 App ID + Access Key",
+      "defaultValue": "apiKey",
+      "menuValues": [
+        {
+          "title": "新版 API Key",
+          "value": "apiKey"
+        },
+        {
+          "title": "旧版 App ID + Access Key",
+          "value": "appKey"
+        }
+      ]
+    },
+    {
+      "identifier": "apiKey",
+      "type": "text",
+      "title": "API Key",
+      "desc": "新版控制台 API Key，对应请求头 X-Api-Key",
+      "textConfig": {
+        "type": "secure",
+        "placeholderText": "请输入火山引擎 API Key"
+      }
+    },
+    {
+      "identifier": "appId",
+      "type": "text",
+      "title": "App ID",
+      "desc": "旧版控制台 APP ID，对应请求头 X-Api-App-Key",
+      "textConfig": {
+        "type": "visible",
+        "placeholderText": "仅旧版鉴权需要填写"
+      }
+    },
+    {
+      "identifier": "accessKey",
+      "type": "text",
+      "title": "Access Key",
+      "desc": "旧版控制台 Access Token，对应请求头 X-Api-Access-Key",
+      "textConfig": {
+        "type": "secure",
+        "placeholderText": "仅旧版鉴权需要填写"
+      }
+    },
+    {
+      "identifier": "glossary",
+      "type": "text",
+      "title": "术语词典（可选）",
+      "desc": "JSON 对象，格式 {\"原词\":\"译词\"}，优先级高于术语表",
+      "textConfig": {
+        "type": "visible",
+        "height": 80,
+        "placeholderText": "{\"字节跳动\":\"ByteDance\"}"
+      }
+    },
+    {
+      "identifier": "glossaryTableId",
+      "type": "text",
+      "title": "术语表 ID（可选）",
+      "desc": "从火山术语管理平台获取，与术语表名称二选一或同时传入",
+      "textConfig": {
+        "type": "visible",
+        "placeholderText": "glossary_table_id"
+      }
+    },
+    {
+      "identifier": "glossaryTableName",
+      "type": "text",
+      "title": "术语表名称（可选）",
+      "desc": "从火山术语管理平台获取，与术语表 ID 二选一或同时传入",
+      "textConfig": {
+        "type": "visible",
+        "placeholderText": "glossary_table_name"
+      }
+    }
+  ]
+}
