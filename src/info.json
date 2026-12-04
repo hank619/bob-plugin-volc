@@ -7,7 +7,7 @@
   "icon": "001",
   "author": "bob-plugin-volc",
   "homepage": "https://github.com/ripperhe/bob",
-  "minBobVersion": "1.8.0",
+  "minBobVersion": "0.5.0",
   "options": [
     {
       "identifier": "authMode",
