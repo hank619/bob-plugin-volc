@@ -12,7 +12,8 @@ var SUCCESS_CODE = 20000000;
 var MAX_BATCH_SIZE = 16;
 
 /**
- * 兼容 Bob 1.8.0+ 的回调方式
+ * 兼容社区版 / 商店版的回调方式
+ * 社区版（如 0.10.3）走 completion；商店版 1.8.0+ 优先走 query.onCompletion
  * @param {object} query
  * @param {function} completion
  * @param {object} payload
