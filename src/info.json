@@ -6,7 +6,7 @@
   "summary": "对接火山引擎豆包语音机器翻译大模型（matx_translate）",
   "icon": "001",
   "author": "bob-plugin-volc",
-  "homepage": "https://github.com/ripperhe/bob",
+  "homepage": "https://github.com/hank619/bob-plugin-volc",
   "minBobVersion": "0.5.0",
   "options": [
     {
